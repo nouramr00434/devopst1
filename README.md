@@ -1,4 +1,4 @@
-# DevOps CI/CD Demo — Containerized Task API
+# DevOps CI/CD — Containerized Task API
 
 **Status:** Demonstration project. The source and workflow are provided; run them and push to your own GitHub repository before claiming a successful CI run or deployment.
 
